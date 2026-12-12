@@ -1,0 +1,243 @@
+/* ===== General styles ===== */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0c0c0c;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+/* ===== Navigation bar ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 7%;
+  background: #111;
+  border-bottom: 3px solid orange;
+}
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+.logo span,
+.small-title,
+h2,
+.price {
+  color: orange;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 17px;
+}
+.nav-links a:hover,
+.nav-links .active {
+  color: orange;
+}
+/* ===== Home page: hero section ===== */
+.hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  padding: 65px 8%;
+}
+.hero-text {
+  width: 48%;
+}
+.hero-image {
+  width: 48%;
+  max-height: 440px;
+  object-fit: cover;
+  border: 2px solid orange;
+}
+/* ===== Headings ===== */
+h1 {
+  font-size: 48px;
+  line-height: 1.15;
+  margin: 10px 0 20px;
+}
+h2 {
+  font-size: 29px;
+}
+.small-title {
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+/* ===== Buttons and links ===== */
+.button,
+button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 24px;
+  background: orange;
+  color: black;
+  border: 2px solid orange;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover,
+button:hover {
+  background: transparent;
+  color: orange;
+}
+/* ===== Home page: introduction ===== */
+.intro {
+  padding: 55px 8%;
+  text-align: center;
+  background: #181818;
+}
+.text-link {
+  color: orange;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* ===== Shared page layout ===== */
+.page {
+  min-height: 650px;
+  padding: 55px 8%;
+}
+.page-intro {
+  color: #ccc;
+}
+/* ===== Shop page: product cards ===== */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  width: calc(25% - 15px);
+  padding: 14px;
+  background: #171717;
+  border: 1px solid #555;
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 5px 0;
+  font-size: 17px;
+}
+.brand {
+  margin: 12px 0 0;
+  color: #aaa;
+  font-size: 12px;
+  font-weight: bold;
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+}
+.buy {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+.buy:hover {
+  color: orange;
+}
+/* ===== About and Contact pages ===== */
+.about-content,
+.contact-layout {
+  display: flex;
+  gap: 55px;
+  align-items: center;
+}
+.about-content > div,
+.contact-layout > section,
+/* ===== Contact form ===== */
+.contact-form {
+  width: 50%;
+}
+.about-image {
+  width: 50%;
+  border: 2px solid orange;
+}
+.about-content li {
+  margin: 8px 0;
+}
+.contact-form {
+  padding: 25px;
+  background: #181818;
+  border: 1px solid #444;
+}
+.contact-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 10px;
+  border: 1px solid #777;
+  font: inherit;
+}
+/* ===== Footer ===== */
+footer {
+  padding: 22px;
+  text-align: center;
+  background: #111;
+  border-top: 2px solid orange;
+  color: #ccc;
+}
+/* ===== Tablet screens (1000px and below) ===== */
+@media (max-width: 1000px) {
+  .card {
+    width: calc(50% - 10px);
+  }
+}
+
+/* ===== Mobile screens (700px and below) ===== */
+@media (max-width: 700px) {
+  .navbar {
+    display: block;
+    text-align: center;
+  }
+  .nav-links {
+    margin-top: 12px;
+  }
+  .nav-links a {
+    margin: 0 8px;
+  }
+  .hero,
+  .about-content,
+  .contact-layout {
+    display: block;
+  }
+  .hero-text,
+  .hero-image,
+  .about-content > div,
+  .about-image,
+  .contact-layout > section,
+  .contact-form {
+    width: 100%;
+  }
+  .hero-image,
+  .about-image {
+    margin-top: 30px;
+  }
+  .card {
+    width: 100%;
+  }
+  h1 {
+    font-size: 38px;
+  }
+}
